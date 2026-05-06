@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "superadmin@gmail.com",
+      "password": "12345",
+      "role": "SUPER_ADMIN",
+      "name": "Super Admin"
+    },
+    {
+      "id": 2,
+      "email": "hr@gmail.com",
+      "password": "12345",
+      "role": "HR_ADMIN",
+      "name": "HR Manager"
+    },
+    {
+      "id": 3,
+      "email": "manager@gmail.com",
+      "password": "12345",
+      "role": "MANAGER",
+      "name": "Project Manager"
+    },
+    {
+      "id": 4,
+      "email": "client@gmail.com",
+      "password": "12345",
+      "role": "CLIENT",
+      "name": "Client User"
+    },
+    {
+      "id": 5,
+      "email": "emp01@gmail.com",
+      "password": "12345",
+      "role": "EMPLOYEE",
+      "name": "Employee One"
+    },
+    {
+      "id": 6,
+      "email": "emp02@gmail.com",
+      "password": "12345",
+      "role": "EMPLOYEE",
+      "name": "Employee Two"
+    }
+  ]
+}
